@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，日常做线上稳定性。<br />这里的仓库主要用来从零学大模型、拆 LLM 推理引擎和 GPU 优化，配套代码在 CPU 上就能跑；另有 nginx 源码教程和几个 agent、运维小工具。</p>
+<p>我是一名 SRE，日常做线上稳定性。<br />这里的仓库主要用来从零学大模型、拆 LLM 推理引擎和 GPU 优化，配套代码在 CPU 上就能跑；另有一本 SRE 电子书、nginx 源码教程和几个 agent、运维小工具。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
-  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-7_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
+  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-8_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
   <a href="https://zyaochen.github.io/weft/"><img src="https://img.shields.io/badge/Weft-%E5%9C%A8%E7%BA%BF%E6%BC%94%E7%A4%BA-2563EB?style=flat-square&amp;labelColor=1F2937" alt="Weft 在线演示" /></a>
   <a href="https://colab.research.google.com/github/zyaochen/zero-to-vllm/blob/main/colab/02-ledger.ipynb"><img src="https://img.shields.io/badge/Colab-vLLM_%E7%AC%AC_2_%E7%AB%A0-F9AB00?style=flat-square&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=1F2937" alt="在 Colab 打开 zero-to-vllm 第 2 章" /></a>
 </p>
@@ -25,6 +25,7 @@
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 22 章 | [22 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
 | [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性 | 33 章 | [24 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每个目录一个 Colab |
 | [LLM 系列](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 65 篇 + 总览 | 不配代码，[694 张配图](https://github.com/zyaochen/llm-atlas) |
+| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 把可靠性当一本账：先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代 | 26 篇 + 索引卷 + 总览 | 不配代码，[293 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾 |
 | [nginx 运维、开发与云原生](https://zyaochen.github.io/nginx-devops/) | 按 nginx 1.31.10 源码讲配置怎么生效，写一个自己的模块，再把 nginx 放进 Kubernetes | 31 章 | [32 个实验目录](https://github.com/zyaochen/nginx-devops)，和正文输出逐行比对 |
 
 ## 工具
@@ -75,6 +76,7 @@ weft serve       # 在 http://localhost:3001 提供画布并打开浏览器
 
 - **zero-to-\* 是学习用的配套代码，不是库**。模拟器复现的是引擎主干里的关键账本，结果要和真实日志对账才算数。各仓库 README 写了版本基线（具体到 commit），换了版本，数字可能对不上。
 - **zero-to-llm 后半部分的案例读数是假设读数**。准确率、时延、成本这些案例数字是示意，不是实测；能复算的是代码输出和公式推导，正文里都标明了。
+- **SRE-RunBook 只用公开资料**，没有工作中的案例；26 起公开事故是为说明机制挑的，不代表事故的总体分布。
 - **Colab notebook 只放 CPU 能跑的命令**。要 GPU、模型文件或运行中服务的命令没有放进去。
 - **nginx-devops 的运维篇和开发篇实验只在 macOS arm64 上跑过**，云原生篇的实验要一台装了 Docker 和 kind 的 Linux 机器。
 - **Weft 的画布数据存在浏览器 IndexedDB 里**，没有同步也没有账号，用「导出备份（.json）」备份；桌面安装包未签名。详见它的 [README](https://github.com/zyaochen/weft#limitations)。
