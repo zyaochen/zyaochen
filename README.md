@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，日常做线上稳定性。<br />这里的仓库主要用来从零学大模型、拆 LLM 推理引擎和 GPU 优化，配套代码在 CPU 上就能跑；另有一本 SRE 电子书、nginx 源码教程和几个 agent、运维小工具。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放的是业余时间的工作：从零拆 LLM 推理引擎（vLLM、SGLang、llama.cpp）和 GPU 优化，配套代码都能在 CPU 上跑；还写了 SRE-RunBook 电子书、nginx 源码教程，做了个 agent 上下文管理工具 Weft。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
