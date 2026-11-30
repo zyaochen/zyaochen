@@ -25,7 +25,7 @@
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 22 章 | [22 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
 | [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性 | 33 章 | [24 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每个目录一个 Colab |
 | [LLM 系列](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 65 篇 + 总览 | 不配代码，[694 张配图](https://github.com/zyaochen/llm-atlas) |
-| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代 | 26 篇 + 索引卷 + 总览 | 不配代码，[293 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾 |
+| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代 | 26 篇 + 2 篇索引卷 + 总览 | 不配代码，[303 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾；算例可用 `tools/arith.py` 复算 |
 | [nginx 运维、开发与云原生](https://zyaochen.github.io/nginx-devops/) | 按 nginx 1.31.10 源码讲配置怎么生效，写一个自己的模块，再把 nginx 放进 Kubernetes | 31 章 | [32 个实验目录](https://github.com/zyaochen/nginx-devops)，和正文输出逐行比对 |
 
 ## 工具
