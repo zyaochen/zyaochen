@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放的是业余时间的工作：LLM 系列从原理长文讲到从零拆推理引擎（vLLM、SGLang、llama.cpp）和 GPU 优化，配套代码都能在 CPU 上跑；还写了 SRE-RunBook / SRE-Network / SRE-System 三本电子书和 nginx 源码教程；另外写了几个给 Claude Code / Codex 用的工具：Weft、weaverbird、llm-relay、Jarvis 和一组 skill。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放的是业余时间的工作：LLM 系列从原理长文讲到从零拆推理引擎（vLLM、SGLang、llama.cpp）和 GPU 优化，配套代码都能在 CPU 上跑；还写了面向 SRE 的六本电子书（SRE-RunBook / SRE-Network / SRE-System / SRE-Data / SRE-Security / SRE-Observability）和 nginx 源码教程；另外写了几个给 Claude Code / Codex 用的工具：Weft、weaverbird、llm-relay、Jarvis 和一组 skill。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
-  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-10_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
+  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-13_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
   <a href="https://zyaochen.github.io/weft/"><img src="https://img.shields.io/badge/Weft-%E5%9C%A8%E7%BA%BF%E6%BC%94%E7%A4%BA-2563EB?style=flat-square&amp;labelColor=1F2937" alt="Weft 在线演示" /></a>
   <a href="https://colab.research.google.com/github/zyaochen/zero-to-vllm/blob/main/colab/02-ledger.ipynb"><img src="https://img.shields.io/badge/Colab-vLLM_%E7%AC%AC_2_%E7%AB%A0-F9AB00?style=flat-square&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=1F2937" alt="在 Colab 打开 zero-to-vllm 第 2 章" /></a>
 </p>
@@ -30,13 +30,16 @@
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 22 章 | [22 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
 | [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性 | 33 章 | [24 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每个目录一个 Colab |
 
-### SRE 三部曲
+### SRE 系列
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
-| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代 | 26 篇 + 2 篇索引卷 + 总览 | 不配代码，[303 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾；算例可用 `tools/arith.py` 复算 |
+| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代 | 26 篇 + 2 篇索引卷 + 总览 | 不配代码，[305 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾；算例可用 `tools/arith.py` 复算 |
 | [SRE-Network](https://zyaochen.github.io/sre-network/) | 围绕连通、容量、收敛、护栏四维，从单机协议栈、单机房 Clos、跨洋骨干与多活、云原生 eBPF 讲到万卡 AI 集群无损网络 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-network)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
 | [SRE-System](https://zyaochen.github.io/sre-system/) | 围绕调度、容量、吞吐、隔离四维，从单机 Linux 内核、NUMA/KVM 虚拟化、容器运行时、K8s 混部调度与存储讲到万卡 AI 异构节点 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-system)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
+| [SRE-Data](https://zyaochen.github.io/sre-data/) | 围绕持久与事务、复制与共识、吞吐与放大、分片与恢复四维，从存储引擎、共识协调、数据库多活、缓存与流存储讲到 AI 数据底座 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-data)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
+| [SRE-Security](https://zyaochen.github.io/sre-security/) | 围绕信任根与身份、最小权限与隔离、供应链与变更可信、检测响应与防自锁四维，从密码证书、零信任身份、内核隔离、云原生供应链讲到 AI 安全与韧性 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-security)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
+| [SRE-Observability](https://zyaochen.github.io/sre-observability/) | 围绕信号保真与口径、采集背压与隔离、高基数与存储引擎、信噪比与单位成本四维，从信号采集、高基数时序、列存日志与采样追踪、持续剖析讲到 AI 遥测与成本治理 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-observability)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
 
 ### nginx
 
@@ -101,7 +104,7 @@ weft serve       # 在 http://localhost:3001 提供画布并打开浏览器
 
 - **zero-to-\* 是学习用的配套代码，不是库**。模拟器复现的是引擎主干里的关键账本，结果要和真实日志对账才算数。各仓库 README 写了版本基线（具体到 commit），换了版本，数字可能对不上。
 - **zero-to-llm 后半部分的案例读数是假设读数**。准确率、时延、成本这些案例数字是示意，不是实测；能复算的是代码输出和公式推导，正文里都标明了。
-- **SRE-RunBook、SRE-Network 与 SRE-System 只用公开资料**，没有工作中的案例；收录的公开事故是为说明机制挑的，不代表事故的总体分布；算例由标准库脚本复算，不替代硬件压测。
+- **SRE 系列六本书（SRE-RunBook / Network / System / Data / Security / Observability）只用公开资料**，没有工作中的案例；收录的公开事故是为说明机制挑的，不代表事故的总体分布；算例由标准库脚本复算，不替代硬件压测。
 - **Colab notebook 只放 CPU 能跑的命令**。要 GPU、模型文件或运行中服务的命令没有放进去。
 - **nginx-devops 的运维篇和开发篇实验只在 macOS arm64 上跑过**，云原生篇的实验要一台装了 Docker 和 kind 的 Linux 机器。
 - **weaverbird、llm-relay、Jarvis 和 skills 是个人工具**，版本之间不保证配置和命令兼容。weaverbird 不设使用名单时，能给机器人发消息的人都能在你电脑上执行命令；Jarvis 的门禁是正则约定，不是沙箱，只在 macOS 上用过。
