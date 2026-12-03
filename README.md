@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放的是业余时间的工作：从零拆 LLM 推理引擎（vLLM、SGLang、llama.cpp）和 GPU 优化，配套代码都能在 CPU 上跑；还写了 SRE-RunBook / SRE-Network / SRE-System 三本电子书、nginx 源码教程，做了个 agent 上下文管理工具 Weft。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放的是业余时间的工作：LLM 系列从原理长文讲到从零拆推理引擎（vLLM、SGLang、llama.cpp）和 GPU 优化，配套代码都能在 CPU 上跑；还写了 SRE-RunBook / SRE-Network / SRE-System 三本电子书和 nginx 源码教程；另外写了几个给 Claude Code / Codex 用的工具：Weft、weaverbird、llm-relay、Jarvis 和一组 skill。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
@@ -17,26 +17,49 @@
 
 每套都有在线阅读版（侧边目录、全文搜索、深浅色），Markdown 原稿在仓库的 `book/` 下。
 
+### LLM 系列
+
+从原理长文讲到能跑的代码。LLM 长文不配代码，讲清一个方向的原理、取舍和数字出处；从零掌握大模型是从数学到交付的基础课；另外四套拆推理引擎和 GPU，每章一个代码目录。
+
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
+| [LLM 长文](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 65 篇 + 总览 | 不配代码，[694 张配图](https://github.com/zyaochen/llm-atlas) |
 | [从零掌握大模型](https://zyaochen.github.io/zero-to-llm/) | 从矩阵乘法讲到推理服务、RAG、Agent 和工程交付，每个技术决策都落到效果、显存、时延、成本四笔账上 | 30 篇 + 总览 | [81 段代码](https://github.com/zyaochen/zero-to-llm)，`tools/verify.py` 和正文输出逐字核对 |
 | [从 0 开始 vLLM](https://zyaochen.github.io/zero-to-vllm/) | 显存账本、调度与抢占、Paged KV、前缀缓存、PD 分离、LoRA、部署实战 | 26 章 | [26 个代码目录](https://github.com/zyaochen/zero-to-vllm)，每章一个 Colab |
 | [从 0 开始 SGLang](https://zyaochen.github.io/zero-to-sglang/) | 内存池与页表、RadixAttention、overlap 调度、HiCache、PD 分离 | 25 章 | [24 个代码目录](https://github.com/zyaochen/zero-to-sglang)，每个目录一个 Colab |
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 22 章 | [22 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
 | [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性 | 33 章 | [24 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每个目录一个 Colab |
-| [LLM 系列](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 65 篇 + 总览 | 不配代码，[694 张配图](https://github.com/zyaochen/llm-atlas) |
+
+### SRE 三部曲
+
+| 系列 | 讲什么 | 篇幅 | 配套 |
+|---|---|---|---|
 | [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代 | 26 篇 + 2 篇索引卷 + 总览 | 不配代码，[303 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾；算例可用 `tools/arith.py` 复算 |
 | [SRE-Network](https://zyaochen.github.io/sre-network/) | 围绕连通、容量、收敛、护栏四维，从单机协议栈、单机房 Clos、跨洋骨干与多活、云原生 eBPF 讲到万卡 AI 集群无损网络 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-network)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
 | [SRE-System](https://zyaochen.github.io/sre-system/) | 围绕调度、容量、吞吐、隔离四维，从单机 Linux 内核、NUMA/KVM 虚拟化、容器运行时、K8s 混部调度与存储讲到万卡 AI 异构节点 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-system)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
+
+### nginx
+
+| 系列 | 讲什么 | 篇幅 | 配套 |
+|---|---|---|---|
 | [nginx 运维、开发与云原生](https://zyaochen.github.io/nginx-devops/) | 按 nginx 1.31.10 源码讲配置怎么生效，写一个自己的模块，再把 nginx 放进 Kubernetes | 31 章 | [32 个实验目录](https://github.com/zyaochen/nginx-devops)，和正文输出逐行比对 |
 
-## 工具
+## Agent 工具
+
+我每天用 Claude Code 和 Codex 干活时写的工具，只在自己的电脑上长期用过。
 
 - **[Weft](https://github.com/zyaochen/weft)**：无限画布上的对话，节点之间的连线就是下一轮的上下文。剪断一根线，下一次回答就读不到那段历史；Claude Code / Codex 会话也能打开成画布来修剪和分支。fork 自 [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)（MIT）。
+- **[weaverbird](https://github.com/zyaochen/weaverbird)**：在飞书里 @ 机器人，让自己电脑上的 Claude Code、Codex 或其他 ACP agent 干活，过程以卡片实时回到飞书；往 main 推代码、删工作目录外的文件这类操作弹审批卡。`npm i -g @zyaochen/weaverbird`。
+- **[llm-relay](https://github.com/zyaochen/llm-relay)**：一个本地地址接所有 LLM 网关，按请求里的模型选网关、换凭据；一个网关额度用完或出错时，同一请求换到下一个提供同一模型的网关。不做协议转换。
+- **[Jarvis](https://github.com/zyaochen/jarvis)**：任务总管。它写验收契约、派 Claude Code / Codex 干活、跑验收命令，危险操作分级放行；夜里把当天的会话整理成长期记忆。
+- **[skills](https://github.com/zyaochen/skills)**：我在用的 9 个 agent skill，包括飞书画板配图 lark-figure、带机械裁判的自主工程循环 evidence-loop、逐轮追问方案的 grilling。
+
+## 老项目
+
 - **[ngx_stream_upstream_check_module](https://github.com/zyaochen/ngx_stream_upstream_check_module)**：给 nginx 四层代理加主动健康检查，支持 TCP、UDP、HTTP 探测，补丁覆盖 nginx 1.24–1.31。
 - **[onssh](https://github.com/zyaochen/onssh)**：在浏览器里登录 SSH 终端，Python 3 + xterm.js，带主机密钥校验和目标白名单。
 
-后两个是 2017 年前后的老项目，2026 年 11 月按当前版本重新整理过。
+这两个是 2017 年前后写的，2026 年 11 月按当前版本重新整理过。
 
 ## 日常工作
 
@@ -81,6 +104,7 @@ weft serve       # 在 http://localhost:3001 提供画布并打开浏览器
 - **SRE-RunBook、SRE-Network 与 SRE-System 只用公开资料**，没有工作中的案例；收录的公开事故是为说明机制挑的，不代表事故的总体分布；算例由标准库脚本复算，不替代硬件压测。
 - **Colab notebook 只放 CPU 能跑的命令**。要 GPU、模型文件或运行中服务的命令没有放进去。
 - **nginx-devops 的运维篇和开发篇实验只在 macOS arm64 上跑过**，云原生篇的实验要一台装了 Docker 和 kind 的 Linux 机器。
+- **weaverbird、llm-relay、Jarvis 和 skills 是个人工具**，版本之间不保证配置和命令兼容。weaverbird 不设使用名单时，能给机器人发消息的人都能在你电脑上执行命令；Jarvis 的门禁是正则约定，不是沙箱，只在 macOS 上用过。
 - **Weft 的画布数据存在浏览器 IndexedDB 里**，没有同步也没有账号，用「导出备份（.json）」备份；桌面安装包未签名。详见它的 [README](https://github.com/zyaochen/weft#limitations)。
 - 2016–2017 年的旧博客已下线，源文件留在 [archive/hexo-blog-2017](https://github.com/zyaochen/zyaochen.github.io/tree/archive/hexo-blog-2017) 分支。
 
