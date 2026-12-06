@@ -40,8 +40,8 @@
 | [SRE-Data](https://zyaochen.github.io/sre-data/) | 围绕持久与事务、复制与共识、吞吐与放大、分片与恢复四维，从存储引擎、共识协调、数据库多活、缓存与流存储讲到 AI 数据底座 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-data)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
 | [SRE-Security](https://zyaochen.github.io/sre-security/) | 围绕信任根与身份、最小权限与隔离、供应链与变更可信、检测响应与防自锁四维，从密码证书、零信任身份、内核隔离、云原生供应链讲到 AI 安全与韧性 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-security)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
 | [SRE-Observability](https://zyaochen.github.io/sre-observability/) | 围绕信号保真与口径、采集背压与隔离、高基数与存储引擎、信噪比与单位成本四维，从信号采集、高基数时序、列存日志与采样追踪、持续剖析讲到 AI 遥测与成本治理 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-observability)，每篇附排障清单；算例可用 `tools/arith.py` 复算 |
-| [SRE-Control](https://zyaochen.github.io/sre-control/) | 把限流、弃载、重试、熔断、扩缩、发布与切流当作「传感、控制器、执行器」的反馈回路，围绕信号与时延、增益与稳定、执行与爆炸半径、护栏与回退四维，讲控制器怎么设计、怎么失稳、失灵时怎么兜底 | 18 篇 + 2 篇待写 + 2 篇索引卷 + 总览 | 不配代码，[180 张配图](https://github.com/zyaochen/sre-control)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 复算 |
-| [SRE-Facility](https://zyaochen.github.io/sre-facility/) | 围绕电力连续性、热余量、物理故障域、硬件可靠性四维，从供电链、制冷、灾害与故障域、硬件机群讲到 AI 设施，讲软件层默认独立的物理故障域在哪里被打破 | 18 篇 + 2 篇待写 + 2 篇索引卷 + 总览 | 不配代码，[182 张配图](https://github.com/zyaochen/sre-facility)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 复算 |
+| [SRE-Control](https://zyaochen.github.io/sre-control/) | 把限流、弃载、重试、熔断、扩缩、发布与切流当作「传感、控制器、执行器」的反馈回路，围绕信号与时延、增益与稳定、执行与爆炸半径、护栏与回退四维，讲控制器怎么设计、怎么失稳、失灵时怎么兜底 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[198 张配图](https://github.com/zyaochen/sre-control)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 复算 |
+| [SRE-Facility](https://zyaochen.github.io/sre-facility/) | 围绕电力连续性、热余量、物理故障域、硬件可靠性四维，从供电链、制冷、灾害与故障域、硬件机群讲到 AI 设施，讲软件层默认独立的物理故障域在哪里被打破 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-facility)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 复算 |
 
 ### nginx
 
