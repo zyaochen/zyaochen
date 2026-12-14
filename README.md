@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放的是业余时间的工作：LLM 系列从原理长文讲到从零拆推理引擎（vLLM、SGLang、llama.cpp）和 GPU 优化，配套代码都能在 CPU 上跑；还写了面向 SRE 的十一本电子书（SRE-RunBook / SRE-Network / SRE-System / SRE-Data / SRE-Security / SRE-Observability / SRE-Control / SRE-Facility / SRE-AI Infra / SRE-Runtime / SRE-Platform）和 nginx 源码教程；另外写了几个给 Claude Code / Codex 用的工具：Weft、weaverbird、llm-relay、Jarvis 和一组 skill。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的四块事：6 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、11 本覆盖全栈的 SRE 电子书、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
