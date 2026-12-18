@@ -51,7 +51,7 @@
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
-| [分布式算法演进录](https://zyaochen.github.io/distributed-algorithms/) | 按「旧方案撞墙 → 新算法破局 → 企业源码级魔改 → 选型与仿真」讲清 1978–2026 主流分布式算法的历史起源与工业分叉（含 Raft 八大工业实现专章） | 18 篇 + 1 篇全景速查 + 总览 | [133 张手绘 SVG 配图](https://github.com/zyaochen/distributed-algorithms)，配套 18 个纯标准库 Python 仿真 `tools/sim.py` |
+| [分布式算法演进录](https://zyaochen.github.io/distributed-algorithms/) | 按「旧方案撞墙 → 新算法破局 → 企业源码级魔改 → 选型与仿真」讲清 1978–2026 主流分布式算法的历史起源与工业分叉（含 Raft 八大工业实现专章与 5 篇 2024–2026 前沿番外） | 18 篇 + 5 篇前沿番外 + 1 篇全景速查 + 总览 | [168 张手绘 SVG 配图](https://github.com/zyaochen/distributed-algorithms)，配套 23 个纯标准库 Python 仿真 `tools/sim.py`、Mini-DST 混沌猎雷 `labs/mini-dst/` 与 TLA+/TLC 验钞 `labs/tla/`，另有 [8 大模块交互游乐场](https://zyaochen.github.io/distributed-algorithms/playground/) |
 
 ### nginx
 
