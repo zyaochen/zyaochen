@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的几块事：6 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、12 本覆盖全栈的 SRE 电子书、1 本手绘插画版《分布式算法演进录》、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的几块事：6 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、12 本覆盖全栈的 SRE 电子书、4 卷手绘插画版 SRE 编外体系（分布式算法演进录、世界级生产事故解剖录、架构评审与故障推演、形式化验证与故障仿真）、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
-  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-20_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
+  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-23_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
   <a href="https://zyaochen.github.io/weft/"><img src="https://img.shields.io/badge/Weft-%E5%9C%A8%E7%BA%BF%E6%BC%94%E7%A4%BA-2563EB?style=flat-square&amp;labelColor=1F2937" alt="Weft 在线演示" /></a>
   <a href="https://colab.research.google.com/github/zyaochen/zero-to-vllm/blob/main/colab/02-ledger.ipynb"><img src="https://img.shields.io/badge/Colab-vLLM_%E7%AC%AC_2_%E7%AB%A0-F9AB00?style=flat-square&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=1F2937" alt="在 Colab 打开 zero-to-vllm 第 2 章" /></a>
 </p>
@@ -24,11 +24,19 @@
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
 | [LLM 长文](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 67 篇 + 总览 | 不配代码，[713 张配图](https://github.com/zyaochen/llm-atlas) |
+<<<<<<< HEAD
 | [从零掌握大模型](https://zyaochen.github.io/zero-to-llm/) | 从矩阵乘法讲到推理服务、RAG、Agent 和工程交付，每个技术决策都落到效果、显存、时延、成本四笔账上 | 30 篇 + 总览 | [81 段代码](https://github.com/zyaochen/zero-to-llm)，每章一个 Colab，`tools/verify.py` 和正文输出逐字核对 |
 | [从 0 开始 vLLM](https://zyaochen.github.io/zero-to-vllm/) | 显存账本、调度与抢占、Paged KV、前缀缓存、PD 分离、LoRA、部署实战 | 27 章 | [27 个代码目录](https://github.com/zyaochen/zero-to-vllm)，每章一个 Colab |
 | [从 0 开始 SGLang](https://zyaochen.github.io/zero-to-sglang/) | 内存池与页表、RadixAttention、overlap 调度、HiCache、PD 分离 | 26 章 | [26 个代码目录](https://github.com/zyaochen/zero-to-sglang)，每章一个 Colab |
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 23 章 | [23 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
 | [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性、功耗墙与 SSD KV | 34 章 | [34 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每章一个 Colab |
+=======
+| [从零掌握大模型](https://zyaochen.github.io/zero-to-llm/) | 从矩阵乘法讲到推理服务、RAG、Agent 和工程交付，每个技术决策都落到效果、显存、时延、成本四笔账上 | 30 篇 + 总览 | [81 段代码](https://github.com/zyaochen/zero-to-llm)，`tools/verify.py` 和正文输出逐字核对 |
+| [从 0 开始 vLLM](https://zyaochen.github.io/zero-to-vllm/) | 显存账本、调度与抢占、Paged KV、前缀缓存、PD 分离、LoRA、部署实战 | 27 章 | [27 个代码目录](https://github.com/zyaochen/zero-to-vllm)，每章一个 Colab |
+| [从 0 开始 SGLang](https://zyaochen.github.io/zero-to-sglang/) | 内存池与页表、RadixAttention、overlap 调度、HiCache、PD 分离 | 26 章 | [26 个代码目录](https://github.com/zyaochen/zero-to-sglang)，每章一个 Colab |
+| [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 23 章 | [23 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
+| [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性、功耗墙与 SSD KV | 34 章 | [34 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每个目录一个 Colab |
+>>>>>>> origin/main
 
 ### SRE 系列
 
@@ -47,11 +55,16 @@
 | [SRE-Platform](https://zyaochen.github.io/sre-platform/) | 围绕状态与漂移、交付与自依赖、容量与经济性、验证与冷启动四维，从 IaC 状态切分与漂移、CI/CD 自依赖与 Break-Glass、多集群多租户、容量压测与 FinOps 讲到混沌工程、区域级冷启动与计划内大规模迁移退服 | 21 篇 + 2 篇索引卷 + 总览 | 不配代码，[209 张配图](https://github.com/zyaochen/sre-platform)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Edge](https://zyaochen.github.io/sre-edge/) | 围绕路由与收敛、命中与护源、端网与体验、经济与韧性四维，从 Anycast/DNS/多 CDN 调度、多级缓存护源、V8/Wasm 边缘计算、移动端弱网与离线韧性讲到 RUM/NEL 观测、95 计费 FinOps 与整网逃逸演练 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-edge)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 
-### 分布式算法
+### SRE 编外体系
+
+十二卷 SRE 正传之外的四本独立手绘插画专著，不写值班 Runbook，从协议机理、跨层事故、架构推演与形式化仿真四个维度与正传双向互链。
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
 | [分布式算法演进录](https://zyaochen.github.io/distributed-algorithms/) | 按「旧方案撞墙 → 新算法破局 → 企业源码级魔改 → 选型与仿真」讲清 1978–2026 主流分布式算法的历史起源与工业分叉（含 Raft 八大工业实现专章与 5 篇 2024–2026 前沿番外） | 18 篇 + 5 篇前沿番外 + 1 篇全景速查 + 总览 | [168 张手绘 SVG 配图](https://github.com/zyaochen/distributed-algorithms)，配套 23 个纯标准库 Python 仿真 `tools/sim.py`、Mini-DST 混沌猎雷 `labs/mini-dst/` 与 TLA+/TLC 验钞 `labs/tla/`，另有 [8 大模块交互游乐场](https://zyaochen.github.io/distributed-algorithms/playground/) |
+| [世界级生产事故解剖录](https://zyaochen.github.io/outage-anatomy/) | 逐分钟跨层解剖 2012–2025 年间 22 起影响全球的公开生产事故，还原潜伏脆弱点、全栈时间线、级联放大与反事实推演，提炼 12 类系统性放大器与 12 本正传双向反查表 | 22 篇 + 1 篇索引卷 + 总览 | [138 张配图](https://github.com/zyaochen/outage-anatomy)（`tools/sketch_svg.py` 确定性手绘 SVG），22 份 `calc/NN.py` 与 `tools/arith.py` 纯标准库复算 |
+| [SRE 架构评审与故障推演](https://zyaochen.github.io/sre-review-drills/) | 50 道覆盖全部 12 层基础设施的生产级开放推演题，每题含三轮递进追问、信封背面算术、Pass / Strong / Staff 三档标尺与致命反模式 | 10 篇 + 1 篇索引卷 + 总览 | [66 张配图](https://github.com/zyaochen/sre-review-drills)（手绘白板 SVG），10 份 `calc/NN.py` 覆盖 50 题算术、`tools/arith.py` 与 60 分钟主持手册 |
+| [可靠性形式化验证与故障仿真](https://zyaochen.github.io/reliability-verification/) | 用 9 套双配置 TLA+ 规约（Buggy 反例 Trace vs Fixed 穷举 0 违背）证明并发切换不变量，用 10 个纯标准库 DES 仿真与手绘 `series_plot` 相变曲线复现亚稳态与 AI 集群拐点 | 16 篇 + 1 篇索引卷 + 总览 | [102 张配图](https://github.com/zyaochen/reliability-verification)（含 `series_plot` 曲线），`labs/tla/run_tlc.py --verify`（18 个配置 CI 真跑）与 `tools/sim.py --verify-all`（10 个 DES 仿真） |
 
 ### nginx
 
@@ -117,7 +130,7 @@ weft serve       # 在 http://localhost:3001 提供画布并打开浏览器
 - **zero-to-\* 是学习用的配套代码，不是库**。模拟器复现的是引擎主干里的关键账本，结果要和真实日志对账才算数。各仓库 README 写了版本基线（具体到 commit），换了版本，数字可能对不上。
 - **zero-to-llm 后半部分的业务场景输入为建模设定**。日均调用量、SLA 门槛与单价等前提为教学场景设定，核心对比由配套确定性仿真与算法脚本实算产出，其余局部示意案例均已在正文标明。
 - **SRE 系列十二本书（RunBook / Network / System / Data / Security / Observability / Control / Facility / AI Infra / Runtime / Platform / Edge）只用公开资料**，没有工作中的案例；收录的公开事故是为说明机制挑的，不代表事故的总体分布；算例由标准库脚本复算，不替代硬件压测。
-- **《分布式算法演进录》专注算法历史、机理反例与企业实现差异**，不替代 SRE-Data 的值班排障清单；配套 `tools/sim.py` 是轻量离散教学模拟器，用于在几秒内复现协议不变量与边界反例。
+- **四卷 SRE 编外体系不替代十二卷正传的值班排障清单**。《分布式算法演进录》专注算法历史、机理反例与企业实现差异；《世界级生产事故解剖录》只采用公开一手复盘与监管报告；《SRE 架构评审与故障推演》的 50 题为开放评审场景；《可靠性形式化验证与故障仿真》的 TLA+ 模型与 `tools/sim.py` 离散仿真用于验证并发不变量与动力学拐点，不替代生产压测。
 - **Colab notebook 只放 CPU 能跑的命令**。要 GPU、模型文件或运行中服务的命令没有放进去。
 - **nginx-devops 的运维篇和开发篇实验只在 macOS arm64 上跑过**，云原生篇的实验要一台装了 Docker 和 kind 的 Linux 机器。
 - **weaverbird、llm-relay、Jarvis 和 skills 是个人工具**，版本之间不保证配置和命令兼容。weaverbird 不设使用名单时，能给机器人发消息的人都能在你电脑上执行命令；Jarvis 的门禁是正则约定，不是沙箱，只在 macOS 上用过。
