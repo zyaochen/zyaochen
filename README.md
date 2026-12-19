@@ -23,7 +23,7 @@
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
-| [LLM 长文](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 66 篇 + 总览 | 不配代码，[702 张配图](https://github.com/zyaochen/llm-atlas) |
+| [LLM 长文](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 67 篇 + 总览 | 不配代码，[713 张配图](https://github.com/zyaochen/llm-atlas) |
 | [从零掌握大模型](https://zyaochen.github.io/zero-to-llm/) | 从矩阵乘法讲到推理服务、RAG、Agent 和工程交付，每个技术决策都落到效果、显存、时延、成本四笔账上 | 30 篇 + 总览 | [81 段代码](https://github.com/zyaochen/zero-to-llm)，每章一个 Colab，`tools/verify.py` 和正文输出逐字核对 |
 | [从 0 开始 vLLM](https://zyaochen.github.io/zero-to-vllm/) | 显存账本、调度与抢占、Paged KV、前缀缓存、PD 分离、LoRA、部署实战 | 27 章 | [27 个代码目录](https://github.com/zyaochen/zero-to-vllm)，每章一个 Colab |
 | [从 0 开始 SGLang](https://zyaochen.github.io/zero-to-sglang/) | 内存池与页表、RadixAttention、overlap 调度、HiCache、PD 分离 | 26 章 | [26 个代码目录](https://github.com/zyaochen/zero-to-sglang)，每章一个 Colab |
