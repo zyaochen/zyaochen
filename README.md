@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的几块事：8 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、12 本覆盖全栈的 SRE 电子书、4 卷手绘插画版 SRE 编外体系（分布式算法演进录、世界级生产事故解剖录、架构评审与故障推演、形式化验证与故障仿真）、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的几块事：8 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、12 本覆盖全栈的 SRE 电子书、5 卷手绘插画版 SRE 编外体系（分布式算法演进录、世界级生产事故解剖录、架构评审与故障推演、形式化验证与故障仿真、生产故障现场取证与排障实录）、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
-  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-25_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
+  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-26_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
   <a href="https://zyaochen.github.io/weft/"><img src="https://img.shields.io/badge/Weft-%E5%9C%A8%E7%BA%BF%E6%BC%94%E7%A4%BA-2563EB?style=flat-square&amp;labelColor=1F2937" alt="Weft 在线演示" /></a>
   <a href="https://colab.research.google.com/github/zyaochen/zero-to-vllm/blob/main/colab/02-ledger.ipynb"><img src="https://img.shields.io/badge/Colab-vLLM_%E7%AC%AC_2_%E7%AB%A0-F9AB00?style=flat-square&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=1F2937" alt="在 Colab 打开 zero-to-vllm 第 2 章" /></a>
 </p>
@@ -36,22 +36,22 @@
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
-| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代、持续运营闭环与大规模组织演进 | 28 篇 + 2 篇索引卷 + 总览 | 不配代码，[323 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
-| [SRE-Network](https://zyaochen.github.io/sre-network/) | 围绕连通、容量、收敛、护栏四维，从单机协议栈、单机房 Clos、跨洋骨干与多活、云原生 eBPF 讲到万卡 AI 集群无损网络 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-network)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
-| [SRE-System](https://zyaochen.github.io/sre-system/) | 围绕调度、容量、吞吐、隔离四维，从单机 Linux 内核、NUMA/KVM 虚拟化、容器运行时、K8s 混部调度与存储讲到万卡 AI 异构节点 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-system)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
-| [SRE-Data](https://zyaochen.github.io/sre-data/) | 围绕持久与事务、复制与共识、吞吐与放大、分片与恢复四维，从存储引擎、共识协调、数据库多活、缓存与流存储讲到 AI 数据底座与数据密集型系统设计 | 22 篇 + 2 篇索引卷 + 总览 | 不配代码，[218 张配图](https://github.com/zyaochen/sre-data)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
+| [SRE-RunBook](https://zyaochen.github.io/sre-runbook/) | 先定目标，再按对的口径量现状，用闭环收回差距；从运维、SRE、云原生讲到 AI 时代、大促峰值保障、持续运营闭环与大规模组织演进 | 29 篇 + 2 篇索引卷 + 总览 | 不配代码，[331 张配图](https://github.com/zyaochen/sre-runbook)，每篇以一份清单结尾；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
+| [SRE-Network](https://zyaochen.github.io/sre-network/) | 围绕连通、容量、收敛、护栏四维，从单机协议栈、单机房 Clos、跨洋骨干与多活、云原生 eBPF 与 DNS/xDS 风暴讲到万卡 AI 集群无损网络 | 21 篇 + 2 篇索引卷 + 总览 | 不配代码，[208 张配图](https://github.com/zyaochen/sre-network)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
+| [SRE-System](https://zyaochen.github.io/sre-system/) | 围绕调度、容量、吞吐、隔离四维，从单机 Linux 内核、NUMA/KVM 虚拟化、机群内核原地升级、容器运行时、K8s 混部调度与存储讲到万卡 AI 异构节点 | 21 篇 + 2 篇索引卷 + 总览 | 不配代码，[208 张配图](https://github.com/zyaochen/sre-system)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
+| [SRE-Data](https://zyaochen.github.io/sre-data/) | 围绕持久与事务、复制与共识、吞吐与放大、分片与恢复四维，从存储引擎、共识协调、数据库多活、缓存与流存储讲到并行文件系统元数据、AI 数据底座与数据密集型系统设计 | 23 篇 + 2 篇索引卷 + 总览 | 不配代码，[226 张配图](https://github.com/zyaochen/sre-data)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Security](https://zyaochen.github.io/sre-security/) | 围绕信任根与身份、最小权限与隔离、供应链与变更可信、检测响应与防自锁四维，从密码证书、零信任身份、内核隔离、云原生供应链与破坏性攻击洁净室恢复讲到 AI 安全与韧性 | 21 篇 + 2 篇索引卷 + 总览 | 不配代码，[209 张配图](https://github.com/zyaochen/sre-security)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Observability](https://zyaochen.github.io/sre-observability/) | 围绕信号保真与口径、采集背压与隔离、高基数与存储引擎、信噪比与单位成本四维，从信号采集、高基数时序、列存日志与采样追踪、持续剖析讲到 AI 遥测与成本治理 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-observability)，每篇附排障清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Control](https://zyaochen.github.io/sre-control/) | 把限流、弃载、重试、熔断、扩缩、发布与切流当作「传感、控制器、执行器」的反馈回路，围绕信号与时延、增益与稳定、执行与爆炸半径、护栏与回退四维，讲控制器怎么设计、怎么失稳、失灵时怎么兜底 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[198 张配图](https://github.com/zyaochen/sre-control)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Facility](https://zyaochen.github.io/sre-facility/) | 围绕电力连续性、热余量、物理故障域、硬件可靠性四维，从供电链、制冷、灾害与故障域、硬件机群讲到 AI 设施，讲软件层默认独立的物理故障域在哪里被打破 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-facility)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
-| [SRE-AI Infra](https://zyaochen.github.io/sre-ai-infra/) | 围绕算力与拓扑、时延与显存、正确性与韧性、效能与经济性四维，从 GPU 池化调度、万卡训练容错与检查点、在线推理显存与投机解码、模型网关讲到 Agent 防失控、统一观测与默认配置陷阱 | 25 篇 + 2 篇索引卷 + 总览 | 不配代码，[245 张配图](https://github.com/zyaochen/sre-ai-infra)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
+| [SRE-AI Infra](https://zyaochen.github.io/sre-ai-infra/) | 围绕算力与拓扑、时延与显存、正确性与韧性、效能与经济性四维，从 GPU 池化调度、万卡训练容错、MoE EP 路由、RL 训推一体、在线推理显存与投机解码、模型网关讲到 Agent 防失控、统一观测与默认配置陷阱 | 27 篇 + 2 篇索引卷 + 总览 | 不配代码，[261 张配图](https://github.com/zyaochen/sre-ai-infra)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Runtime](https://zyaochen.github.io/sre-runtime/) | 围绕线上服务进程本身，从 JVM/Go/Python/Node 内存与 GC、并发过载与舱壁、HTTP/gRPC 客户端陷阱、消息与工作流幂等讲到优雅启停、低开销取证与服务自愈 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-runtime)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Platform](https://zyaochen.github.io/sre-platform/) | 围绕状态与漂移、交付与自依赖、容量与经济性、验证与冷启动四维，从 IaC 状态切分与漂移、CI/CD 自依赖与 Break-Glass、多集群多租户、容量压测与 FinOps 讲到混沌工程、区域级冷启动与计划内大规模迁移退服 | 21 篇 + 2 篇索引卷 + 总览 | 不配代码，[209 张配图](https://github.com/zyaochen/sre-platform)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 | [SRE-Edge](https://zyaochen.github.io/sre-edge/) | 围绕路由与收敛、命中与护源、端网与体验、经济与韧性四维，从 Anycast/DNS/多 CDN 调度、多级缓存护源、V8/Wasm 边缘计算、移动端弱网与离线韧性讲到 RUM/NEL 观测、95 计费 FinOps 与整网逃逸演练 | 20 篇 + 2 篇索引卷 + 总览 | 不配代码，[200 张配图](https://github.com/zyaochen/sre-edge)，每篇附 Runbook 清单；算例可用 `tools/arith.py` 与 `calc/NN.py` 复算 |
 
 ### SRE 编外体系
 
-十二卷 SRE 正传之外的四本独立手绘插画专著，不写值班 Runbook，从协议机理、跨层事故、架构推演与形式化仿真四个维度与正传双向互链。
+十二卷 SRE 正传之外的五本独立手绘插画专著，从协议机理、跨层事故、架构推演、形式化仿真与一线终端取证五个维度与正传双向互链。
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
@@ -59,6 +59,7 @@
 | [世界级生产事故解剖录](https://zyaochen.github.io/outage-anatomy/) | 逐分钟跨层解剖 2012–2025 年间 22 起影响全球的公开生产事故，还原潜伏脆弱点、全栈时间线、级联放大与反事实推演，提炼 12 类系统性放大器与 12 本正传双向反查表 | 22 篇 + 1 篇索引卷 + 总览 | [138 张配图](https://github.com/zyaochen/outage-anatomy)（`tools/sketch_svg.py` 确定性手绘 SVG），22 份 `calc/NN.py` 与 `tools/arith.py` 纯标准库复算 |
 | [SRE 架构评审与故障推演](https://zyaochen.github.io/sre-review-drills/) | 50 道覆盖全部 12 层基础设施的生产级开放推演题，每题含三轮递进追问、信封背面算术、Pass / Strong / Staff 三档标尺与致命反模式 | 10 篇 + 1 篇索引卷 + 总览 | [66 张配图](https://github.com/zyaochen/sre-review-drills)（手绘白板 SVG），10 份 `calc/NN.py` 覆盖 50 题算术、`tools/arith.py` 与 60 分钟主持手册 |
 | [可靠性形式化验证与故障仿真](https://zyaochen.github.io/reliability-verification/) | 用 9 套双配置 TLA+ 规约（Buggy 反例 Trace vs Fixed 穷举 0 违背）证明并发切换不变量，用 10 个纯标准库 DES 仿真与手绘 `series_plot` 相变曲线复现亚稳态与 AI 集群拐点 | 16 篇 + 1 篇索引卷 + 总览 | [102 张配图](https://github.com/zyaochen/reliability-verification)（含 `series_plot` 曲线），`labs/tla/run_tlc.py --verify`（18 个配置 CI 真跑）与 `tools/sim.py --verify-all`（10 个 DES 仿真） |
+| [生产故障现场取证与排障实录](https://zyaochen.github.io/sre-debugging-labs/) | 围绕 Linux 内核、网络边界、语言运行时、存储数据面、云原生控制面与 AI/GPU 六大故障域，还原 18 起带残缺告警与干扰假线索的现场破案实录与跨层命令速查矩阵 | 18 篇 + 1 篇索引卷 + 总览 | [114 张配图](https://github.com/zyaochen/sre-debugging-labs)（`sketch-figure v0.2.0` + `series_plot` 异常波形），纯标准库确定性取证引擎 `tools/forensics.py --verify-all`（18 案可复现） |
 
 ### nginx
 
