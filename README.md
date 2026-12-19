@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=160&amp;section=header&amp;text=zyaochen&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的几块事：6 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、12 本覆盖全栈的 SRE 电子书、4 卷手绘插画版 SRE 编外体系（分布式算法演进录、世界级生产事故解剖录、架构评审与故障推演、形式化验证与故障仿真）、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
+<p>我是一名 SRE，主要做全球高可用机房架构、数据面可靠性和度量。<br />这里放业余时间做的几块事：8 套 LLM 与推理引擎书稿（配能在 CPU 上跑的代码）、12 本覆盖全栈的 SRE 电子书、4 卷手绘插画版 SRE 编外体系（分布式算法演进录、世界级生产事故解剖录、架构评审与故障推演、形式化验证与故障仿真）、nginx 1.31.10 源码教程，以及几个给 Claude Code / Codex 用的日常工具（Weft、weaverbird、llm-relay、Jarvis 和一组 skill）。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
-  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-23_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
+  <a href="https://zyaochen.github.io/#read"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-25_%E5%A5%97%E4%B9%A6%E7%A8%BF-0891B2?style=flat-square&amp;labelColor=1F2937" alt="在线阅读" /></a>
   <a href="https://zyaochen.github.io/weft/"><img src="https://img.shields.io/badge/Weft-%E5%9C%A8%E7%BA%BF%E6%BC%94%E7%A4%BA-2563EB?style=flat-square&amp;labelColor=1F2937" alt="Weft 在线演示" /></a>
   <a href="https://colab.research.google.com/github/zyaochen/zero-to-vllm/blob/main/colab/02-ledger.ipynb"><img src="https://img.shields.io/badge/Colab-vLLM_%E7%AC%AC_2_%E7%AB%A0-F9AB00?style=flat-square&amp;logo=googlecolab&amp;logoColor=white&amp;labelColor=1F2937" alt="在 Colab 打开 zero-to-vllm 第 2 章" /></a>
 </p>
@@ -19,7 +19,7 @@
 
 ### LLM 系列
 
-从原理长文讲到能跑的代码。LLM 长文不配代码，讲清一个方向的原理、取舍和数字出处；从零掌握大模型是从数学到交付的基础课；另外四套拆推理引擎和 GPU，每章一个代码目录。
+从原理长文讲到能跑的代码。LLM 长文不配代码，讲清一个方向的原理、取舍和数字出处；从零掌握大模型是从数学到交付的基础课；另外六套覆盖推理引擎、GPU 优化、后训练与 RL 系统以及 Agent 运行时，每章一个代码目录。
 
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
@@ -29,6 +29,8 @@
 | [从 0 开始 SGLang](https://zyaochen.github.io/zero-to-sglang/) | 内存池与页表、RadixAttention、overlap 调度、HiCache、PD 分离 | 28 章 | [28 个代码目录](https://github.com/zyaochen/zero-to-sglang)，每章一个 Colab |
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 24 章 | [24 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
 | [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性、功耗墙与 SSD KV | 34 章 | [34 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每章一个 Colab |
+| [从 0 开始后训练与 RL 系统](https://zyaochen.github.io/zero-to-rl/) | SFT 打包、LoRA/QLoRA、DPO、PPO、GRPO/DAPO、verl/OpenRLHF 异构分离、权重同步、长尾气泡与 Agentic RL | 18 章 | [18 个代码目录](https://github.com/zyaochen/zero-to-rl)，每章一个 Colab，110 张配图 |
+| [从 0 开始 Agent 运行时](https://zyaochen.github.io/zero-to-agent/) | 上下文四区预算、前缀缓存经济、历史压缩、MCP 按需加载、幂等恢复、记忆分层、沙箱审批门与 Eval 治理 | 16 章 | [16 个代码目录](https://github.com/zyaochen/zero-to-agent)，每章一个 Colab，98 张配图 |
 
 ### SRE 系列
 
