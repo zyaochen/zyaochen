@@ -24,11 +24,11 @@
 | 系列 | 讲什么 | 篇幅 | 配套 |
 |---|---|---|---|
 | [LLM 长文](https://zyaochen.github.io/llm-atlas/) | 地基、系统、工程、场景四层长文，讲清原理、取舍和数字出处 | 66 篇 + 总览 | 不配代码，[702 张配图](https://github.com/zyaochen/llm-atlas) |
-| [从零掌握大模型](https://zyaochen.github.io/zero-to-llm/) | 从矩阵乘法讲到推理服务、RAG、Agent 和工程交付，每个技术决策都落到效果、显存、时延、成本四笔账上 | 30 篇 + 总览 | [81 段代码](https://github.com/zyaochen/zero-to-llm)，`tools/verify.py` 和正文输出逐字核对 |
+| [从零掌握大模型](https://zyaochen.github.io/zero-to-llm/) | 从矩阵乘法讲到推理服务、RAG、Agent 和工程交付，每个技术决策都落到效果、显存、时延、成本四笔账上 | 30 篇 + 总览 | [81 段代码](https://github.com/zyaochen/zero-to-llm)，每章一个 Colab，`tools/verify.py` 和正文输出逐字核对 |
 | [从 0 开始 vLLM](https://zyaochen.github.io/zero-to-vllm/) | 显存账本、调度与抢占、Paged KV、前缀缓存、PD 分离、LoRA、部署实战 | 27 章 | [27 个代码目录](https://github.com/zyaochen/zero-to-vllm)，每章一个 Colab |
 | [从 0 开始 SGLang](https://zyaochen.github.io/zero-to-sglang/) | 内存池与页表、RadixAttention、overlap 调度、HiCache、PD 分离 | 26 章 | [26 个代码目录](https://github.com/zyaochen/zero-to-sglang)，每章一个 Colab |
 | [从 0 开始 llama.cpp](https://zyaochen.github.io/zero-to-llama/) | GGUF / GGML 结构、内存与带宽预测器、量化对照、CPU 调优、投机解码 | 23 章 | [23 个代码目录](https://github.com/zyaochen/zero-to-llama)，每章一个 Colab |
-| [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性、功耗墙与 SSD KV | 34 章 | [25 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每个目录一个 Colab |
+| [从 0 开始 GPU 优化](https://zyaochen.github.io/zero-to-gpu/) | 性能账本、访存与 GEMM、Tensor Core、互联、NCCL、K8s 调度、可靠性、功耗墙与 SSD KV | 34 章 | [34 个代码目录](https://github.com/zyaochen/zero-to-gpu)，每章一个 Colab |
 
 ### SRE 系列
 
@@ -115,7 +115,7 @@ weft serve       # 在 http://localhost:3001 提供画布并打开浏览器
 ## 限制
 
 - **zero-to-\* 是学习用的配套代码，不是库**。模拟器复现的是引擎主干里的关键账本，结果要和真实日志对账才算数。各仓库 README 写了版本基线（具体到 commit），换了版本，数字可能对不上。
-- **zero-to-llm 后半部分的案例读数是假设读数**。准确率、时延、成本这些案例数字是示意，不是实测；能复算的是代码输出和公式推导，正文里都标明了。
+- **zero-to-llm 后半部分的业务场景输入为建模设定**。日均调用量、SLA 门槛与单价等前提为教学场景设定，核心对比由配套确定性仿真与算法脚本实算产出，其余局部示意案例均已在正文标明。
 - **SRE 系列十二本书（RunBook / Network / System / Data / Security / Observability / Control / Facility / AI Infra / Runtime / Platform / Edge）只用公开资料**，没有工作中的案例；收录的公开事故是为说明机制挑的，不代表事故的总体分布；算例由标准库脚本复算，不替代硬件压测。
 - **《分布式算法演进录》专注算法历史、机理反例与企业实现差异**，不替代 SRE-Data 的值班排障清单；配套 `tools/sim.py` 是轻量离散教学模拟器，用于在几秒内复现协议不变量与边界反例。
 - **Colab notebook 只放 CPU 能跑的命令**。要 GPU、模型文件或运行中服务的命令没有放进去。
