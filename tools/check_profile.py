@@ -1,74 +1,76 @@
 #!/usr/bin/env python3
-"""Check that the numbers in README.md match the cards on the homepage.
+"""Check that the book list and totals in README.md match the homepage.
 
 Usage: python3 tools/check_profile.py [HOMEPAGE]
 
 HOMEPAGE is a URL or a local index.html (default https://zyaochen.github.io/).
 The homepage is generated from the series repos and checked against them in
-zyaochen/zyaochen.github.io, so it is the reference here. Per series row:
+zyaochen/zyaochen.github.io, so it is the reference here:
 
-- 篇幅: the numbers before 篇 / 章 add up to the chapter count of the card
-- 配套: "N 张配图" equals the card's 配图, "N 段代码 / 个代码目录 / 个实验目录" its 配套代码
-- the 在线阅读 badge counts the series cards
+- every series in the homepage shelf appears in README.md (and vice versa)
+- the headline book count and total chapter count match the homepage shelf
+- the overview table's per-domain chapter totals add up to the homepage total
 """
 
 import re
 import sys
 import urllib.request
-from html import unescape
 from pathlib import Path
-from urllib.parse import unquote
 
 README = Path(__file__).resolve().parent.parent / "README.md"
-CARD = re.compile(r'<article class="card series.*?</article>', re.DOTALL)
-ROW = re.compile(r"^\| \[[^\]]+\]\(https://zyaochen\.github\.io/([^/]+)/\) \|(.*)$", re.MULTILINE)
+SHELF_UL = re.compile(r'<ul class="shelf">(.*?)</ul>', re.DOTALL)
+SHELF_ITEM = re.compile(
+    r'<li><a href="https://zyaochen\.github\.io/([^/]+)/">'
+    r'<span class="name">[^<]*</span>'
+    r'<span class="repo">[^<]*</span>'
+    r'<span class="count">(\d+)\s*(?:篇|章)</span></a></li>',
+)
+README_BOOK = re.compile(r"\[[^\]]+\]\(https://zyaochen\.github\.io/([^/]+)/\)")
+HEADLINE = re.compile(r"(\d+)\s*套工程电子书（(\d+)\s*章）")
+OVERVIEW_ROW = re.compile(r"^\| \*\*[^*]+\*\* \|([^|]+)\|", re.MULTILINE)
+NON_BOOK_PATHS = {"weft"}
 
 
-def cards(html):
-    """Return {repo: {"chapters": n, "figures": n, "code": n}} from the homepage cards."""
-    out = {}
-    for card in CARD.findall(html):
-        repo = re.search(r'<h3><a href="https://github\.com/zyaochen/([^"]+)"', card).group(1)
-        nums = {"chapters": int(re.search(r"章节目录（(\d+) 章）", card).group(1))}
-        for key, label in (("figures", "配图"), ("code", "配套代码")):
-            m = re.search(rf"<span>{label}</span><span>(\d+)", card)
-            if m:
-                nums[key] = int(m.group(1))
-        out[repo] = nums
-    return out
+def shelf_books(html):
+    """Return {repo: chapters} parsed from the homepage shelf."""
+    m = SHELF_UL.search(html)
+    chunk = m.group(1) if m else html
+    return {repo: int(n) for repo, n in SHELF_ITEM.findall(chunk)}
 
 
-def rows(text):
-    """Return {repo: {...}} with the numbers written in the README table."""
-    out = {}
-    for repo, rest in ROW.findall(text):
-        cells = [c.strip() for c in rest.split("|")]
-        size, extra = cells[1], cells[2]
-        nums = {"chapters": sum(int(n) for n in re.findall(r"(\d+) (?:篇|章)", size))}
-        m = re.search(r"(\d+) 张配图", extra)
-        if m:
-            nums["figures"] = int(m.group(1))
-        m = re.search(r"(\d+) (?:段代码|个代码目录|个实验目录)", extra)
-        if m:
-            nums["code"] = int(m.group(1))
-        out[repo] = nums
-    return out
+def readme_books(text):
+    """Return the set of book repos linked in README.md."""
+    return {r for r in README_BOOK.findall(text) if r not in NON_BOOK_PATHS}
 
 
 def problems(html, text):
-    home, readme = cards(html), rows(text)
-    bad = [f"{r}: on the homepage, missing from the README table" for r in home if r not in readme]
-    bad += [f"{r}: in the README table, not on the homepage" for r in readme if r not in home]
-    for repo, nums in readme.items():
-        for key, n in nums.items():
-            want = home.get(repo, {}).get(key)
-            if want is not None and n != want:
-                bad.append(f"{repo}: README says {key} {n}, homepage says {want}")
-    badge = re.search(r"在线阅读-(\d+)_套书稿", unquote(unescape(text)))
-    if not badge:
-        bad.append("README: 在线阅读 badge with the series count not found")
-    elif int(badge.group(1)) != len(home):
-        bad.append(f"README: badge says {badge.group(1)} series, homepage has {len(home)}")
+    home = shelf_books(html)
+    listed = readme_books(text)
+    bad = [f"{r}: on the homepage, missing from README.md" for r in home if r not in listed]
+    bad += [f"{r}: in README.md, not on the homepage" for r in sorted(listed) if r not in home]
+
+    want_books = len(home)
+    want_chapters = sum(home.values())
+    m = HEADLINE.search(text)
+    if not m:
+        bad.append("README: headline book/chapter count not found")
+    else:
+        got_books, got_chapters = int(m.group(1)), int(m.group(2))
+        if got_books != want_books:
+            bad.append(f"README: headline says {got_books} books, homepage has {want_books}")
+        if got_chapters != want_chapters:
+            bad.append(
+                f"README: headline says {got_chapters} chapters, homepage has {want_chapters}"
+            )
+
+    table_chapters = 0
+    for cell in OVERVIEW_ROW.findall(text):
+        for n in re.findall(r"(\d+)\s*(?:篇|章)", cell):
+            table_chapters += int(n)
+    if table_chapters != want_chapters:
+        bad.append(
+            f"README: overview table totals {table_chapters} chapters, homepage has {want_chapters}"
+        )
     return bad
 
 
@@ -80,8 +82,9 @@ def main():
             html = r.read().decode("utf-8")
     else:
         html = Path(src).read_text(encoding="utf-8")
-    bad = problems(html, README.read_text(encoding="utf-8"))
-    print(f"compared {len(rows(README.read_text(encoding='utf-8')))} README rows with {src}")
+    text = README.read_text(encoding="utf-8")
+    bad = problems(html, text)
+    print(f"compared {len(readme_books(text))} README books with {src}")
     if bad:
         print("\n".join(bad))
         sys.exit(f"{len(bad)} mismatches")
