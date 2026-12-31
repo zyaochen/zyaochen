@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:2563EB,100:06B6D4&amp;height=150&amp;section=header&amp;text=zyaochen&amp;fontSize=46&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36" width="100%" alt="zyaochen" />
 
-<p>做全球高可用机房架构、数据面可靠性与度量的 SRE。<br />业余整理 34 套工程电子书（850 章）、17 个纯浏览器交互实验场，以及日常配合 Claude Code / Codex 使用的 5 个开源工具。</p>
+<p>做全球高可用机房架构、数据面可靠性与度量的 SRE。<br />业余整理 34 套工程电子书（858 章）、17 个纯浏览器交互实验场，以及日常配合 Claude Code / Codex 使用的 5 个开源工具。</p>
 
 <p>
   <a href="https://zyaochen.github.io/"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E4%B8%BB%E9%A1%B5-zyaochen.github.io-2563EB?style=flat-square&amp;labelColor=1F2937" alt="项目主页" /></a>
@@ -18,8 +18,8 @@
 
 | 板块 | 规模 | 核心内容 | 入口 |
 |---|---|---|---|
-| **SRE 全栈体系** | 12 正传 + 5 编外（393 篇） | RunBook 到 Edge 全栈、分布式算法演进、22 起跨层事故解剖、50 道架构推演、10 套 TLA+/DES 验证、18 案现场取证与 6 套可运行沙箱 | [专题页](https://zyaochen.github.io/sre.html) · [17 个交互游乐场](https://zyaochen.github.io/labs.html) |
-| **LLM 与推理引擎** | 8 套 · 250 章 · 179 Colab | 原理长文、大模型四笔账、vLLM / SGLang / llama.cpp、GPU 优化、后训练与 RL 系统、Agent 运行时（CPU 可跑） | [专题页](https://zyaochen.github.io/llm.html) · [vLLM Colab](https://colab.research.google.com/github/zyaochen/zero-to-vllm/blob/main/colab/02-ledger.ipynb) |
+| **SRE 全栈体系** | 12 正传 + 5 编外（394 篇） | RunBook 到 Edge 全栈、分布式算法演进、22 起跨层事故解剖、50 道架构推演、10 套 TLA+/DES 验证、18 案现场取证与 10 套可运行沙箱 | [专题页](https://zyaochen.github.io/sre.html) · [17 个交互游乐场](https://zyaochen.github.io/labs.html) |
+| **LLM 与推理引擎** | 8 套 · 257 章 · 183 Colab | 原理长文、大模型四笔账、vLLM / SGLang / llama.cpp、GPU 优化、后训练与 RL 系统、Agent 运行时（CPU 可跑，配跨 8 书实时检索） | [专题页](https://zyaochen.github.io/llm.html) · [跨 8 书搜索](https://zyaochen.github.io/llm.html#llm-search) |
 | **语言源码与 nginx** | 9 套 · 207 篇 + 2 老项目 | Go 1.26.1 / Rust 1.91.1 / CPython 3.15.3 / Erlang/OTP 29.2 / OpenJDK 27 / LuaJIT 2.1 / V8 14.6 & Node.js v26 / LLVM 23 & GCC 16（C++）一手源码手绘长卷、nginx 1.31.10 源码与云原生实验、[stream 健康检查](https://github.com/zyaochen/ngx_stream_upstream_check_module)、[onssh](https://github.com/zyaochen/onssh) | [专题页](https://zyaochen.github.io/lang.html) |
 | **Agent 工具** | 5 个个人工具 | [Weft](https://github.com/zyaochen/weft)（上下文画布）· [weaverbird](https://github.com/zyaochen/weaverbird)（飞书驱动本机 Agent）· [llm-relay](https://github.com/zyaochen/llm-relay)（多网关中继）· [Jarvis](https://github.com/zyaochen/jarvis)（任务总管）· [skills](https://github.com/zyaochen/skills)（9 个 skill） | [工具总览](https://zyaochen.github.io/#agent) |
 
